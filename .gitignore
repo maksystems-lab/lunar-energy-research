@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.tiff
+*.tif
+*.img
+*.jp2
+.env
+.vscode/
